@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 22.1h | 7 |
+| Week 3 | Tier 1 | 21.75h | 7 |
 
 ## Contents
 
@@ -162,7 +162,7 @@ I made an entry for my display project on this and now I can't delete it so I am
 
 ### 2026-11-27: In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the t
 
-**2.5h**
+**2.15h**
 
 In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the tune that I downloaded from a ringtone website. I uploaded the code and tested it out but nothing happened and the DFPlayer wasn't lighting up. I re-wired everything with the nano floating instead of on the breadboard so I could use the socket to pin jumper wires. The code still didn't work, even after I took out the part with the switch. I played around with a few configurations and code setups but couldn't find anything that worked. I think that the problem is with the DFPlayer or the code some how. Tommorow I am going to test with another Arduino Nano or other supplies. Hopefully that will work, but I really need some sleep.
 
