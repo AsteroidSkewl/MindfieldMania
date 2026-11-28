@@ -20,7 +20,7 @@
 4. [2026-10-23: I decided that I needed to learn IDE so that I could make the project run smoother. I wanted the intro to play on the flick of a switch which would require some modifications to the code. Steamakersbl](#2026-10-23-i-decided-that-i-needed-to-learn-ide-so-that-i-co)
 5. [2026-10-24: I went to Jaycar to go and buy the speaker I will be using for this project. I wanted to make sure that I had the correct size, and that it would fit well.](#2026-10-24-i-went-to-jaycar-to-go-and-buy-the-speaker-i-will)
 6. [2026-11-16: I made an entry for my display project on this and now I can't delete it so I am making this entry that doesn't mean anything. I went to Jaycar and bought a speaker. Then I soldered it up. This is the](#2026-11-16-i-made-an-entry-for-my-display-project-on-this-an)
-7. [2026-11-27: In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the t](#2026-11-27-in-this-session-i-laid-out-a-breadboard-with-the-)
+7. [2026-11-26: In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the t](#2026-11-26-in-this-session-i-laid-out-a-breadboard-with-the-)
 8. [2026-11-27: I continued troubleshooting on the bread board and finally found a solution!](#2026-11-27-i-continued-troubleshooting-on-the-bread-board-an)
 
 ## Design
@@ -161,7 +161,7 @@ I made an entry for my display project on this and now I can't delete it so I am
 
 ![WhatsApp Image 2026-11-19 at 4.33.11 PM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/32ad4f03d0ef92145a31dcc3b9d47e249203a2090f367f584e6f61061f4a24fb.jpg)
 
-### 2026-11-27: In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the t
+### 2026-11-26: In this session, I laid out a breadboard with the components for the project. I had to do some dodgy connections because I only have pin to socket jumper wires. I formatted the SD card and added the t
 
 **2.15h**
 
