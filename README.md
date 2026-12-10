@@ -5,6 +5,10 @@ This project is going to be a portable MP3 player whose sole purpose is to play 
 
 ![IdeaSketch](Photos/IdeaSketch.jpg)
 
+And here is what it actually turned out to look like when I made it:
+
+![Finished product](Photos/FinishedPlayer.jpg)
+
 Here are the electronic parts that I will be using to create the player:
 - Arduino Nano | Taking the input of the button to play the sound.
 - DFPlayer | Reading the SD card and amplifying the sound for the speaker.
